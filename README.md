@@ -2,7 +2,7 @@
 
 A single-page React app for adding, editing, completing and deleting tasks. Framer Motion animates the list as it changes.
 
-**Try it** — Add “Read paper”, edit it to “Read IP102 paper”, then mark it complete and remove it.
+**Try it** — Add “Read paper”, edit it to “Read the paper on Friday”, then mark it complete and remove it.
 
 ## Run locally
 
